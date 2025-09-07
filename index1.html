@@ -1,0 +1,387 @@
+!DOCTYPE html>
+<html lang="ru">
+<a href="file:///C:/Users/%D0%9F%D0%B0%D0%B2%D0%B5%D0%BB/Desktop/urok2/index1.html">Открыть локальный файл</a>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Спортивное Питание и Тренировки Дома</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@400&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: white;
+            color: black; /* Шрифт чёрный для основного текста */
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden; /* Для плавности */
+        }
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+            color: red; /* Красный для заголовков, чтобы было круто и энергично */
+        }
+        header {
+            background-color: blue;
+            color: white;
+            padding: 40px; /* Увеличил для крутости */
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2); /* Тень для глубины */
+        }
+        nav {
+            background-color: green;
+            padding: 15px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        nav ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+        }
+        nav ul li {
+            margin: 0 20px;
+        }
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s; /* Анимация для крутости */
+        }
+        nav ul li a:hover {
+            color: yellow; /* Hover эффект */
+        }
+        .section {
+            padding: 40px;
+            margin: 30px auto;
+            max-width: 1200px;
+            background-color: rgba(249, 249, 249, 0.9); /* Полупрозрачный для фонов */
+            border-radius: 30px; /* Более округлые */
+            box-shadow: 0 8px 16px rgba(0,0,0,0.1); /* Тени для 3D-эффекта */
+        }
+        .motivation {
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 150px 40px; /* Больше пространства */
+            font-size: 28px;
+            font-weight: bold;
+            border-radius: 30px;
+            position: relative;
+            overflow: hidden;
+        }
+        .motivation::before { /* Псевдо-элемент для оверлея */
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.4); /* Затемнение для читаемости текста */
+            z-index: 1;
+        }
+        .motivation > * {
+            position: relative;
+            z-index: 2;
+        }
+        .login-form {
+            max-width: 400px; /* Шире для удобства */
+            margin: 30px auto;
+            padding: 30px;
+            background-color: #e0f7fa;
+            border-radius: 30px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        input {
+            width: 100%;
+            padding: 15px;
+            margin: 15px 0;
+            border: 1px solid #ccc;
+            border-radius: 15px;
+            transition: border-color 0.3s;
+        }
+        input:focus {
+            border-color: green; /* Фокус эффект */
+        }
+        button {
+            width: 100%;
+            padding: 15px;
+            background-color: green;
+            color: white;
+            border: none;
+            border-radius: 15px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        button:hover {
+            background-color: darkgreen; /* Hover */
+}
+        footer {
+            background-color: blue;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            width: 100%;
+            bottom: 0;
+        }
+        /* Добавляем parallax эффект для фонов */
+        .parallax {
+            background-attachment: fixed;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+        /* Анимация для бегущего человека */
+        @keyframes run {
+            0% { transform: translateX(-100%); }
+            100% { transform: translateX(100vw); }
+        }
+        .running-man {
+            position: absolute;
+            bottom: 20px;
+            left: 0;
+            width: 100px;
+            height: 100px;
+            background: url('https://via.placeholder.com/100x100?text=Бегущий+Человек') no-repeat center/cover;
+            animation: run 10s linear infinite; /* Бегущий человек анимация */
+            z-index: 3;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Спортивное Питание, БЖУ и Домашние Тренировки</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#home">ГлаСайт  2@@@💜💜😷😷..
+li><a href="#nutrition">Питание</a></li>
+            <li><a href="#workouts">Тренировки</a></li>
+            <li><a href="#bju">БЖУ Калькулятор</a></li>
+            <li><a href="#contact">Контакты</a></li>
+        </ul>
+    </nav>
+
+    <div id="home" class="section motivation parallax" style="background-image: url('https://via.placeholder.com/1920x1080?text=Море+и+Бегущий+Человек');">
+        "Твоё тело - твой храм. Начни строить его сегодня!"
+        <p>Добро пожаловать! Здесь вы найдёте всё для здорового образа жизни: советы по питанию, домашним тренировкам и расчёту БЖУ. Не забывайте о сне — он важен для восстановления. Взрослым рекомендуется 7-9 часов сна в сутки. Хороший сон помогает мышцам расти, улучшает настроение и повышает энергию. Избегайте экранов перед сном, создайте тёмную и прохладную комнату.</p>
+        <div class="running-man"></div> <!-- Бегущий человек -->
+    </div>
+
+    <div id="nutrition" class="section">
+        <h2>Спортивное Питание</h2>
+        <p>Спортивное питание помогает достичь целей в фитнесе. Основные компоненты: протеины для мышц (курица, яйца, творог), углеводы для энергии (овсянка, фрукты, рис), жиры для гормонов (авокадо, орехи, рыба). Добавки вроде протеинового порошка или витаминов D и C полезны, если рацион неполный. Пейте много воды — 2-3 литра в день. Избегайте сахара и фастфуда.</p>
+        <div class="motivation parallax" style="background-image: url('https://via.placeholder.com/800x400?text=Река+с+Природой'); padding: 80px; border-radius: 30px;">
+            "Правильное питание - ключ к успеху!"
+        </div>
+    </div>
+
+    <div id="workouts" class="section motivation parallax" style="background-image: url('https://via.placeholder.com/1920x1080?text=Озеро+с+Птицами+и+Бегущим');">
+        <h2>Тренировки в Домашних Условиях</h2>
+        <p>Домашние тренировки просты и эффективны. Не нужен спортзал! Начните с разминки: 5 минут прыжков или кругов рук. Примеры:</p>
+        <ul>
+            <li><strong>Отжимания:</strong> Лежа на полу, опускайтесь и поднимайтесь. 3 подхода по 10-15 раз. Укрепляют грудь, руки и плечи.</li>
+            <li><strong>Приседания:</strong> Ноги на ширине плеч, садитесь как на стул. 3 подхода по 15-20 раз. Для ног и ягодиц.</li>
+            <li><strong>Планка:</strong> Держитесь на локтях и носках, тело прямое. 3 раза по 20-60 секунд. Для пресса и спины.</li>
+            <li><strong>Берпи:</strong> Приседание, прыжок назад в планку, отжимание, прыжок вперёд. 3 подхода по 10 раз. Полная кардио-тренировка.</li>
+        </ul>
+        <p>Тренируйтесь 3-5 раз в неделю, чередуя дни отдыха. Слушайте тело — если болит, отдохните.</p>
+        <div class="running-man" style="bottom: 40px;"></div> <!-- Ещё один бегущий для динамики -->
+    </div>
+
+    <div id="bju" class="section">
+        <h2>Калькулятор БЖУ и Калорий</h2>
+        <p>БЖУ — это Белки, Жиры, Углеводы. Они основа питания. Белки строят мышцы (1.6-2.2 г на кг веса), жиры поддерживают здоровье (0.8-1 г на кг), углеводы дают энергию (остальное от калорий). Для похудения: дефицит калорий 500 в день. Для набора: surplus 300-500.</p>
+        <p>Калькулятор калорий (по формуле Харриса-Бенедикта):</p>
+        <form id="calorieForm">
+            <label>Пол: <select id="gender"><option value="male">Мужской</option><option value="female">Женский</option></select></label><br>
+            <label>Возраст: <input type="number" id="age" required></label><br>
+            <label>Вес (кг): <input type="number" id="weight" required></label><br>
+            <label>Рост (см): <input type="number" id="height" required></label><br>
+            <label>Активность: <select id="activity">
+                <option value="1.2">Сидячий</option>
+                <option value="1.375">Лёгкая</option>
+                <option value="1.55">Средняя</option><option value="1.725">Высокая</option>
+                <option value="1.9">Экстремальная</option>
+            </select></label><br>
+            <button type="button" onclick="calculateCalories()">Рассчитать</button>
+        </form>
+        <p id="result"></p>
+        <div class="motivation parallax" style="background-image: url('https://via.placeholder.com/800x400?text=Морской+Пейзаж+с+Волнами'); padding: 80px; border-radius: 30px;">
+            "Баланс БЖУ — путь к идеальной форме!"
+        </div>
+        <script>
+            function calculateCalories() {
+                const gender = document.getElementById('gender').value;
+                const age = parseFloat(document.getElementById('age').value);
+                const weight = parseFloat(document.getElementById('weight').value);
+                const height = parseFloat(document.getElementById('height').value);
+                const activity = parseFloat(document.getElementById('activity').value);
+                
+                let bmr;
+                if (gender === 'male') {
+                    bmr = 88.362 + (13.397 * weight) + (4.799 * height) - (5.677 * age);`html
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Спортивное Питание и Тренировки Дома</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@400&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: white;
+            color: black; /* Шрифт чёрный для основного текста */
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden; /* Для плавности */
+        }
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+            color: red; /* Красный для заголовков, чтобы было круто и энергично */
+        }
+        header {
+            background-color: blue;
+            color: white;
+            padding: 40px; /* Увеличил для крутости */
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2); /* Тень для глубины */
+        }
+        nav {
+            background-color: green;
+            padding: 15px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        nav ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+        }
+        nav ul li {
+            margin: 0 20px;
+        }
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s; /* Анимация для крутости */
+        }
+        nav ul li a:hover {
+            color: yellow; /* Hover эффект */
+        }
+        .section {
+            padding: 40px;
+            margin: 30px auto;
+            max-width: 1200px;
+            background-color: rgba(249, 249, 249, 0.9); /* Полупрозрачный для фонов */
+            border-radius: 30px; /* Более округлые */
+            box-shadow: 0 8px 16px rgba(0,0,0,0.1); /* Тени для 3D-эффекта */
+        }
+        .motivation {
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 150px 40px; /* Больше пространства */
+            font-size: 28px;
+            font-weight: bold;
+            border-radius: 30px;
+            position: relative;
+            overflow: hidden;
+        }
+        .motivation::before { /* Псевдо-элемент для оверлея */
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.4); /* Затемнение для читаемости текста */
+            z-index: 1;
+        }
+        .motivation > * {
+            position: relative;
+            z-index: 2;
+        }
+        .login-form {
+            max-width: 400px; /* Шире для удобства */
+            margin: 30px auto;
+            padding: 30px;
+            background-color: #e0f7fa;
+            border-radius: 30px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        input {
+            width: 100%;
+            padding: 15px;
+            margin: 15px 0;
+            border: 1px solid #ccc;
+            border-radius: 15px;
+            transition: border-color 0.3s;
+        }
+        input:focus {
+            border-color: green; /* Фокус эффект */
+        }
+        button {
+            width: 100%;
+            padding: 15px;
+            background-color: green;
+            color: white;
+            border: none;
+            border-radius: 15px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        button:hover {
+            background-color: darkgreen; /* Hover */}
+        footer {
+            background-color: blue;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            width: 100%;
+            bottom: 0;
+        }
+        /* Добавляем parallax эффект для фонов */
+        .parallax {
+            background-attachment: fixed;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+        /* Анимация для бегущего человека */
+        @keyframes run {
+            0% { transform: translateX(-100%); }
+            100% { transform: translateX(100vw); }
+        }
+        .running-man {
+            position: absolute;
+            bottom: 20px;
+            left: 0;
+            width: 100px;
+            height: 100px;
+            background: url('https://via.placeholder.com/100x100?text=Бегущий+Человек') no-repeat center/cover;
+            animation: run 10s linear infinite; /* Бегущий человек анимация */
+            z-index: 3;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Спортивное Питание, БЖУ и Домашние Тренировки</h1>
+    </header>
+
+    <nav>
+        <ul>
